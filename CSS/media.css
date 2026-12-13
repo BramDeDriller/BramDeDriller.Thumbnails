@@ -1,0 +1,328 @@
+/* =====================================
+   RESPONSIVE DESIGN - ALLE SCHERMFORMATEN
+   ===================================== */
+
+/* Algemene instellingen */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* NAVIGATIE */
+nav.navigatieLogoMidden {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: clamp(8px, 2vw, 25px);
+    gap: 10px;
+    background: white;
+}
+
+.navigatieLogoMidden ul {
+    display: flex;
+    align-items: center;
+    gap: clamp(2px, 1vw, 12px);
+    min-width: 0;
+}
+
+.navigatieLogoMidden li {
+    padding: 8px clamp(4px, 1vw, 16px);
+    font-size: clamp(9px, 1vw, 13px);
+    white-space: nowrap;
+}
+
+.logonav {
+    width: clamp(30px, 4vw, 50px);
+    height: auto;
+}
+
+/* HEADER */
+.split-header {
+    display: flex;
+    width: 100%;
+    height: auto;
+    min-height: 75vh;
+}
+
+.panel {
+    width: 50%;
+    min-width: 0;
+    min-height: 450px;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.panel-content {
+    width: 100%;
+    padding: 15px;
+}
+
+.panel-content h1 {
+    font-size: clamp(18px, 3vw, 45px);
+    letter-spacing: clamp(1px, 0.5vw, 8px);
+}
+
+/* GALLERY */
+.MAIN {
+    width: 100%;
+    height: auto;
+    padding: clamp(40px, 7vw, 100px) 20px;
+}
+
+.mainH1 {
+    font-size: clamp(32px, 6vw, 72px);
+    padding-top: 0;
+    padding-bottom: 35px;
+    text-align: center;
+}
+
+.gallery {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.thumbnail-container {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.thumbnail-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+.text {
+    font-size: clamp(15px, 2vw, 25px);
+}
+
+.smp {
+    font-size: clamp(13px, 1.7vw, 22px);
+    line-height: 1.4;
+}
+
+.see-more-btn {
+    max-width: 100%;
+}
+
+/* ABOUT */
+aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    height: auto;
+    padding: 80px 5%;
+}
+
+.TekstHeader {
+    padding: 0;
+    width: 100%;
+}
+
+.TekstHeader h1 {
+    font-size: clamp(30px, 5vw, 72px);
+}
+
+.TekstHeader h3 {
+    font-size: clamp(18px, 2.5vw, 30px);
+}
+
+.TekstHeader h5 {
+    font-size: clamp(14px, 1.3vw, 18px);
+    line-height: 1.7;
+    padding: 10px;
+}
+
+.grootprf {
+    width: min(40vw, 350px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin: auto;
+}
+
+.grootprf img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* CONTACT */
+#Contact {
+    width: 100%;
+    padding: clamp(40px, 7vw, 80px) 20px;
+}
+
+.section-title {
+    font-size: clamp(28px, 4vw, 45px);
+    letter-spacing: clamp(2px, 0.5vw, 6px);
+}
+
+.contact-text {
+    font-size: clamp(14px, 1.5vw, 17px);
+}
+
+.discord-card {
+    max-width: 100%;
+    padding: clamp(20px, 4vw, 35px);
+}
+
+.discord-username {
+    font-size: clamp(18px, 3vw, 27px);
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   TABLET
+   ===================================== */
+
+@media screen and (max-width: 900px) {
+
+    .split-header {
+        flex-direction: column;
+    }
+
+    .panel {
+        width: 100%;
+        min-height: 450px;
+    }
+
+    .row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    aside {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .grootprf {
+        width: min(55vw, 320px);
+    }
+}
+
+/* =====================================
+   SMARTPHONE
+   ===================================== */
+
+@media screen and (max-width: 600px) {
+
+    nav.navigatieLogoMidden {
+        grid-template-columns: 1fr auto 1fr;
+        padding: 8px 4px;
+        gap: 2px;
+    }
+
+    .navigatieLogoMidden ul {
+        gap: 0;
+    }
+
+    .navigatieLogoMidden li {
+        padding: 6px 4px;
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+    .logonav {
+        width: 30px;
+    }
+
+    .panel {
+        min-height: 350px;
+    }
+
+    .panel-content h1 {
+        font-size: clamp(18px, 6vw, 28px);
+        letter-spacing: 2px;
+    }
+
+    .row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .thumbnail-container {
+        aspect-ratio: 16 / 10;
+    }
+
+    aside {
+        padding: 55px 18px;
+        gap: 35px;
+    }
+
+    .grootprf {
+        width: min(65vw, 260px);
+    }
+
+    .TekstHeader h1 {
+        font-size: 34px;
+    }
+
+    .discord-card {
+        width: 100%;
+    }
+}
+
+/* KLEINE SMARTPHONES */
+@media screen and (max-width: 360px) {
+
+    .navigatieLogoMidden li {
+        padding: 5px 2px;
+        font-size: 8px;
+    }
+
+    .logonav {
+        width: 26px;
+    }
+}
+
+/* TOEGANKELIJKHEID */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
