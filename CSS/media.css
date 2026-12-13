@@ -25,8 +25,9 @@ img {
 
 /* NAVIGATIE */
 nav.navigatieLogoMidden {
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
     width: 100%;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
@@ -34,6 +35,7 @@ nav.navigatieLogoMidden {
     padding: clamp(8px, 2vw, 25px);
     gap: 10px;
     background: white;
+    z-index: 100;
 }
 
 .navigatieLogoMidden ul {
